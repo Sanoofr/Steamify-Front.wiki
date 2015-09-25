@@ -1,8 +1,8 @@
 # Liste des contacts
 
 Format JSON attendu : 
-{
-	"friendslist":[
+
+{"friendslist":[
 			{
 				"steamid": "IDSTEAM",
 				"friend_since": TIMESTAMP,
