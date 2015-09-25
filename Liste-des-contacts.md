@@ -1,7 +1,7 @@
 # Liste des contacts
 
 Format JSON attendu : 
-
+```
 {"friendslist":[
 			{
 				"steamid": "IDSTEAM",
@@ -21,3 +21,4 @@ Format JSON attendu :
 			{...}
 		      ]
 }
+```
